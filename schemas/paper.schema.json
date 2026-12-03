@@ -1,0 +1,134 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Research Paper Record",
+  "type": "object",
+  "required": [
+    "paper_id",
+    "title",
+    "document_status",
+    "analysis_status"
+  ],
+  "properties": {
+    "paper_id": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "authors": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "year": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "venue": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "doi": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "canonical_url": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "uri"
+    },
+    "version": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "document_status": {
+      "enum": [
+        "abstract_only",
+        "partial_full_text",
+        "full_text_reviewed"
+      ]
+    },
+    "abstract": {
+      "type": "string"
+    },
+    "research_questions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "domain_tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "method_families": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "threat_model": {
+      "type": "object"
+    },
+    "input_visibility": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "datasets": {
+      "type": "array"
+    },
+    "metrics": {
+      "type": "array"
+    },
+    "key_findings": {
+      "type": "array"
+    },
+    "limitations": {
+      "type": "array"
+    },
+    "implementation_notes": {
+      "type": "array"
+    },
+    "evidence_items": {
+      "type": "array"
+    },
+    "related_papers": {
+      "type": "array"
+    },
+    "analysis_status": {
+      "enum": [
+        "queued",
+        "screened",
+        "in_progress",
+        "reviewed",
+        "needs_update"
+      ]
+    },
+    "last_reviewed": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "change_log": {
+      "type": "array"
+    }
+  },
+  "additionalProperties": true
+}
