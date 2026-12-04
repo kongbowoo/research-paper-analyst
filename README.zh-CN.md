@@ -2,9 +2,9 @@
 
 **将学术论文转化为可追溯的研究证据、可复现的实验方案和可落地的技术创新思路。**
 
-[English](README.md) · [简体中文](README.zh-CN.md)
+[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
-![版本](https://img.shields.io/badge/版本-2.0.0-blue) ![语言](https://img.shields.io/badge/语言-English%20%7C%20简体中文-brightgreen) ![许可证](https://img.shields.io/badge/许可证-见仓库说明-lightgrey)
+![版本](https://img.shields.io/badge/版本-2.0.0-blue) ![语言](https://img.shields.io/badge/语言-五种语言-brightgreen) ![许可证](https://img.shields.io/badge/许可证-见仓库说明-lightgrey)
 
 Research Paper Analyst 是一个模块化的科研论文分析 Skill，覆盖从文献发现、论文精读、证据提取、知识库组织，到跨论文综合分析、实验设计和面向专利的技术创新挖掘的完整研究流程。
 
@@ -142,4 +142,4 @@ Skill 将四类工作流组合成一个可迭代的研究闭环：
 
 ---
 
-**从这里开始：** [`SKILL.md`](SKILL.md) · **English documentation:** [`README.md`](README.md)
+**从这里开始：** [`SKILL.md`](SKILL.md) · **English:** [`README.md`](README.md) · **繁體中文：** [`README.zh-TW.md`](README.zh-TW.md) · **日本語：** [`README.ja.md`](README.ja.md) · **한국어：** [`README.ko.md`](README.ko.md)
