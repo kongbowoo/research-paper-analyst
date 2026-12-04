@@ -2,9 +2,9 @@
 
 **A structured research workflow for turning academic papers into traceable evidence, reproducible experiments, and actionable technical ideas.**
 
-[English](README.md) · [简体中文](README.zh-CN.md)
+[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
-![Version](https://img.shields.io/badge/version-2.0.0-blue) ![Language](https://img.shields.io/badge/language-English%20%7C%20简体中文-brightgreen) ![License](https://img.shields.io/badge/license-see%20repository-lightgrey)
+![Version](https://img.shields.io/badge/version-2.0.0-blue) ![Language](https://img.shields.io/badge/language-5%20languages-brightgreen) ![License](https://img.shields.io/badge/license-see%20repository-lightgrey)
 
 Research Paper Analyst is a modular Skill for the full research lifecycle: literature discovery, paper reading, evidence extraction, knowledge-base organization, cross-paper synthesis, experiment design, and patent-oriented technical ideation.
 
@@ -141,4 +141,4 @@ When contributing, keep claims evidence-backed, preserve the distinction between
 
 ---
 
-**Start here:** [`SKILL.md`](SKILL.md) · **中文说明：** [`README.zh-CN.md`](README.zh-CN.md)
+**Start here:** [`SKILL.md`](SKILL.md) · **简体中文：** [`README.zh-CN.md`](README.zh-CN.md) · **繁體中文：** [`README.zh-TW.md`](README.zh-TW.md) · **日本語：** [`README.ja.md`](README.ja.md) · **한국어：** [`README.ko.md`](README.ko.md)
